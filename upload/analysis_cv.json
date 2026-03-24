@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "### Nom du plat :  \n**Steak frites** (ou *steak grillé aux frites*, un plat classique de la cuisine occidentale, souvent servi dans les brasseries ou les steakhouses).  \n\n\n### Ingrédients visibles :  \n- **Steak** : Une pièce de viande (probablement de bœuf) grillée, avec des traces de grillades (marques de cuisson) bien marquées, de couleur brune dorée et une texture juteuse. La viande semble tendre, avec des fibres bien dessinées.  \n- **Frites** : Des frites épaisses (style *steak frites*), dorées et croustillantes, avec une légère teinte ambrée, indiquant une cuisson à la friture ou au four.  \n- **Salade** : Un mélange de feuilles de laitue (type *frisée* ou *laitue verte*) fraîches, légèrement croquantes, disposées à côté du steak.  \n- **Sauce** : Un petit pot en plastique contenant une sauce blanche crémeuse (probablement une sauce béchamel, mayonnaise ou sauce aux herbes), destinée à accompagner le steak ou les frites.  \n- **Assaisonnement** : Une pincée de piment rouge (ou paprika) saupoudrée sur le bord du plat, ajoutant une touche de couleur et de saveur.  \n\n\n### Style de présentation :  \nLe plat est servi sur une **assiette blanche rectangulaire** (ou carrée), qui met en valeur les couleurs des ingrédients : le brun du steak, le jaune des frites, le vert de la salade et le blanc de la sauce. Le steak est placé au centre, les frites en tas à côté, la salade à gauche, et le pot de sauce à côté de la salade. Un couteau (avec un manche noir) est posé sur le steak, suggérant que le plat est prêt à être dégusté. L’arrangement est simple, rustique et appétissant, typique des plats « comfort food » (nourriture réconfortante).  \n\n\n### Ambiance du restaurant (si visible) :  \nL’arrière-plan montre une **table en bois foncé** (probablement un mobilier de type bistrot ou brasserie), avec une surface lisse et chaleureuse. L’éclairage semble doux et naturel, évoquant une ambiance conviviale et décontractée, adaptée à un repas entre amis ou en famille. L’absence de décor sophistiqué suggère un restaurant accessible, axé sur la qualité des plats simples et traditionnels.  \n\n\nCe plat incarne le classique « steak frites », un incontournable de la cuisine française et internationale, servi dans un cadre chaleureux et sans prétention.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1774231094,
+  "id": "202603230957493129e033bee046d6",
+  "model": "glm-4.6v",
+  "object": "chat.completion",
+  "request_id": "202603230957493129e033bee046d6",
+  "usage": {
+    "completion_tokens": 635,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 991,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    },
+    "total_tokens": 1626
+  }
+}

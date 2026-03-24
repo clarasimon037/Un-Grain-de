@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "### Nom du plat :  \nCe plat s’apparente à un **pavé de saumon grillé (ou poêlé) avec accompagnements** (frites, salade, pain et sauce). Il s’agit d’un plat de poisson typique des brasseries ou des restaurants de cuisine française/belge, souvent servi comme « pavé de saumon » ou « saumon grillé complet ».  \n\n\n### Ingrédients visibles :  \n- **Pavé de saumon** : Une pièce de poisson (probablement de saumon atlantique) avec la peau grillée/croustillante, de couleur brune dorée. La chair sous la peau semble cuite (rosée ou blanche selon le degré de cuisson).  \n- **Frites** : Des frites épaisses, dorées et croustillantes, présentées en tas. Elles ont une texture « rustique » (peut-être frites à la poêle ou au four).  \n- **Salade** : Un mélange de feuilles de salade variées :  \n  - Feuilles vertes (laitue, roquette ou endive) ;  \n  - Feuilles violettes (chou rouge ou radicchio) ;  \n  - Feuilles jaunes (éventuellement endive blanche).  \n- **Pain** : Une demi-baguette ou un morceau de pain de campagne, avec une mie aérée et une croûte dorée.  \n- **Sauce** : Une sauce onctueuse, de couleur beige/ocre, servie dans un petit ramequin (et aussi étalée sous le saumon). Elle pourrait être une sauce au beurre, une sauce tartare, une sauce béchamel ou une mayonnaise épicée.  \n\n\n### Style de présentation :  \n- **Assiette** : Un plat rectangulaire (blanc, avec des points noirs discrets) qui met en valeur les ingrédients.  \n- **Disposition** :  \n  - Le pavé de saumon est placé au centre, avec la peau visible (aspect appétissant et croustillant).  \n  - Les frites sont groupées à gauche, en tas.  \n  - La salade est disposée à droite, avec des feuilles mélangées pour un aspect coloré.  \n  - Le pain est posé en haut à droite, sur la salade.  \n  - La sauce est servie dans un petit ramequin à gauche, et une partie est étalée sous le saumon (pour l’aromatiser).  \n- **Esthétique** : Le plat est équilibré, avec des couleurs contrastées (brun du saumon, doré des frites, vert/violet de la salade, beige de la sauce) qui rendent le plat appétissant. La présentation est simple mais soignée, typique d’un plat « de tous les jours » dans un restaurant traditionnel.  \n\n\nCe plat combine le poisson (saumon) avec des accompagnements classiques (frites, salade, pain) et une sauce onctueuse, offrant un repas complet et savoureux.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1774231768,
+  "id": "20260323100855671d2f6e94284966",
+  "model": "glm-4.6v",
+  "object": "chat.completion",
+  "request_id": "20260323100855671d2f6e94284966",
+  "usage": {
+    "completion_tokens": 707,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 1175,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    },
+    "total_tokens": 1882
+  }
+}

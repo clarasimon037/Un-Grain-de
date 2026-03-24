@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "### Nom du plat :  \n**Salade de jambon de Parme, saumon fumé et légumes rôtis** (ou *Salade de crudités au jambon cru et saumon fumé*, selon la tradition culinaire)  \n\n\n### Ingrédients visibles :  \n- **Base de salade** : Un mélange de feuilles de salade variées (salade verte, frisée, éventuellement endives ou chou rouge pour la couleur) disposées en couche de fond.  \n- **Jambon de Parme** : Tranches fines et translucides de jambon cru (rose pâle, aspect juteux), réparties sur la salade.  \n- **Saumon fumé** : Un bloc de saumon fumé (couleur orangée, texture dense) placé au centre, peut-être légèrement émietté ou en portion.  \n- **Légumes rôtis** : Petits morceaux de tomates cerises ou de poivrons rouges rôtis (aspect caramélisé, couleur rouge vif), ajoutant une touche sucrée et acidulée.  \n- **Fromage** : Lamelles de parmesan (blanches, translucides, croquantes) éparpillées sur l’ensemble du plat.  \n- **Germes** : Micro-pousses vertes (type cresson ou alfalfa) pour un aspect frais et une touche de croquant.  \n- **Graines** : Graines de sésame noires (petits points noirs) parsemées pour une touche de texture et de saveur.  \n\n\n### Style de présentation :  \n- **Assiette** : Servi sur une assiette blanche, carrée et plate, qui met en valeur les couleurs vives des ingrédients.  \n- **Disposition** : Les ingrédients sont disposés de manière **naturelle et aérée**, sans excès de superposition. La base de salade forme un lit vert, sur lequel reposent les tranches de jambon de Parme, le bloc de saumon fumé (au centre) et les légumes rôtis. Le fromage, les germes et les graines sont éparpillés pour ajouter de la texture et de la couleur.  \n- **Esthétique** : Le plat allie des couleurs contrastées (vert de la salade, rose du jambon, orange du saumon, rouge des légumes, blanc du fromage) pour un aspect appétissant et frais. La présentation est **rustique mais soignée**, typique des salades méditerranéennes ou italiennes, où l’on met en valeur les ingrédients frais et de qualité.  \n\n\nCe plat combine des saveurs salées (jambon, saumon, parmesan), légèrement fumées (saumon) et acidulées (légumes rôtis), avec une texture croquante (feuilles de salade, parmesan, germes) et juteuse (jambon, saumon).",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1774231856,
+  "id": "202603231010241c2e24b56d8b45a1",
+  "model": "glm-4.6v",
+  "object": "chat.completion",
+  "request_id": "202603231010241c2e24b56d8b45a1",
+  "usage": {
+    "completion_tokens": 682,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 1007,
+    "prompt_tokens_details": {
+      "cached_tokens": 28
+    },
+    "total_tokens": 1689
+  }
+}

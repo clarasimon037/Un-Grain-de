@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "### Nom du plat  \nIl s’agit d’un **steak grillé accompagné de pommes de terre rôties et d’une salade verte**, probablement un plat de boucherie ou de brasserie classique.  \n\n\n### Ingrédients visibles  \n- **Steak** : Un morceau de viande de bœuf grillé, avec des marques de cuisson (grillées) sur la surface, de couleur brun foncé (signe d’une cuisson à cœur, peut-être medium ou medium-rare).  \n- **Pommes de terre** : Des tranches de pommes de terre rôties (ou frites) dorées, avec une texture croquante à l’extérieur et tendre à l’intérieur.  \n- **Salade** : Un mélange de feuilles vertes (arugula, salade frisée) fraîches, ajoutant une touche de légèreté.  \n- **Sauce** : Un petit bol de sauce crèmeuse (peut-être une sauce au poivre, à l’ail, ou une béchamel), de couleur beige, servie en accompagnement.  \n\n\n### Style de présentation  \nLe plat est servi sur une **assiette blanche rectangulaire** (ou carrée) avec un bord légèrement décoré de poudre rouge (probablement du paprika ou du piment en poudre, pour un effet visuel). Le steak est placé au centre, les pommes de terre à côté, la salade verte en dessous (ou à côté) du steak, et le bol de sauce dans un coin de l’assiette. La disposition est **équilibrée et appétissante**, avec des couleurs contrastées (brun du steak, doré des pommes de terre, vert de la salade, beige de la sauce) qui attirent l’œil.  \n\n\n### Ambiance du restaurant (si visible)  \nL’arrière-plan montre une **table en bois sombre** (probablement un mobilier de restaurant) et une personne assise (visage flou, mais présence d’un client). L’ambiance semble **chaleureuse et conviviale**, typique d’un restaurant de quartier ou d’une brasserie, avec une décoration simple et un service axé sur les plats comfort food. La lumière est douce, ce qui renforce une atmosphère détendue, idéale pour un repas entre amis ou en famille.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1774231121,
+  "id": "202603230958201c3d4ba00ded422d",
+  "model": "glm-4.6v",
+  "object": "chat.completion",
+  "request_id": "202603230958201c3d4ba00ded422d",
+  "usage": {
+    "completion_tokens": 534,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 217,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    },
+    "total_tokens": 751
+  }
+}

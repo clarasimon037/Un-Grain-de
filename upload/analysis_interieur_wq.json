@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "Cet intérieur de restaurant propose une ambiance **chaleureuse et accueillante**, avec une décoration qui allie **simplicité et authenticité**. Le style se rapproche d’un **bistrot moderne** ou d’un restaurant de quartier, où le confort et la convivialité sont mis en avant.  \n\n\n### **Ambiance**  \nL’atmosphère est **intime et relaxante**, idéale pour un repas entre amis ou en famille. La lumière douce (provenant des spots encastrés au plafond) crée une ambiance cozy, sans être trop sombre. Les tables sont bien espacées, ce qui permet de converser sans gêne. Une bouteille de gel hydroalcoolique sur la table suggère une attention à l’hygiène, tout en gardant un ton décontracté.  \n\n\n### **Décoration**  \n- **Murs et couleurs** : Les murs sont peints en **taupe** (ou gris clair), avec une partie inférieure en **panneaux de bois verticaux** (style « wainscoting »), ajoutant une touche rustique. Un grand tableau noir (menu) avec un cadre en bois apporte une touche de **charme authentique**, comme dans les bistrots traditionnels.  \n- **Éléments décoratifs** : Trois **disques de vinyle** (ou plaques rondes) sont accrochés au mur, donnant un petit côté « musical » ou « vintage ». Une **bannière verte** (peut-être un rideau ou un tissu décoratif) est visible dans le fond, près d’un escalier, ajoutant une touche de couleur vive et un peu de cachet.  \n- **Meubles et mobilier** : Les tables sont en **bois foncé** (aspect massif), avec des sets de table bleus qui apportent une touche de fraîcheur. Les chaises sont en bois avec des dossiers simples, pratiques et confortables. Les verres, assiettes et couverts sont disposés de manière ordonnée, donnant une impression de propreté et de préparation soignée.  \n\n\n### **Style**  \nLe style est **contemporain-rustique**, mêlant des éléments modernes (spots encastrés, design des tables) à des touches classiques (panneaux de bois, tableau noir, mobilier en bois). C’est un intérieur qui se veut **accessible** et **invitant**, sans excès de décoration, pour que les convives se sentent à l’aise.  \n\n\nEn résumé, cet espace propose une ambiance conviviale, avec une décoration simple mais soignée, qui privilégie le confort et l’authenticité, typique d’un bon restaurant de quartier.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1774233502,
+  "id": "20260323103742f906382f3eaf4d76",
+  "model": "glm-4.6v",
+  "object": "chat.completion",
+  "request_id": "20260323103742f906382f3eaf4d76",
+  "usage": {
+    "completion_tokens": 621,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 1851,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    },
+    "total_tokens": 2472
+  }
+}

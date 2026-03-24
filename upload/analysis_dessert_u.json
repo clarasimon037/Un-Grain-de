@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "### Nom du dessert :  \n**Pavlova aux pommes caramélisées, crème chantilly et glace vanille**  \n\n\n### Ingrédients visibles :  \n1. **Base de meringue** : Une base de meringue croustillante, légèrement dorée, avec une texture aérée et cassante.  \n2. **Crème chantilly** : Une couche de crème fouettée onctueuse, de couleur blanche, entre la meringue et les autres éléments.  \n3. **Tranches de pommes** : Des rondelles de pommes fines, probablement caramélisées (légère teinte dorée), disposées en couronne sur la crème.  \n4. **Glace vanille** : Une boule de glace à la vanille, de couleur crème pâle, posée au centre des pommes.  \n5. **Garniture de noix** : Des morceaux de noix (amandes ou noisettes) concassés, parsemés sur la glace et les pommes.  \n6. **Sucre glace** : Une fine poudre de sucre glace, saupoudrée sur la meringue et le plat, ajoutant une touche blanche et un aspect festif.  \n\n\n### Style de présentation :  \n- **Assiette** : Le dessert est servi sur une assiette noire à pois blancs, qui contraste fortement avec les couleurs claires du dessert (blanc de la meringue, crème, pommes dorées) et met en valeur les textures.  \n- **Structure** : Le dessert est construit en **strates** : base de meringue → couche de crème chantilly → couronne de pommes → boule de glace → garniture de noix. Cette superposition crée une hauteur et un aspect élégant.  \n- **Détails esthétiques** : La poudre de sucre glace est dispersée de manière artistique (non uniforme), donnant un look « artisanal » et gourmand. Les tranches de pommes sont disposées de manière régulière, conférant une touche de raffinement.  \n- **Ambiance** : La présentation est **soignée mais naturelle**, avec un équilibre entre les textures (croustillant de la meringue, onctuosité de la crème, douceur de la glace) et les couleurs (blanc, doré, crème, noir de l’assiette).  \n\n\nCe dessert allie classicisme (pavlova) et touches modernes (caramélisation des pommes, garniture de noix), avec une présentation qui mise sur la contrastes et l’harmonie visuelle.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1774233129,
+  "id": "202603231031360802fb7eac144078",
+  "model": "glm-4.6v",
+  "object": "chat.completion",
+  "request_id": "202603231031360802fb7eac144078",
+  "usage": {
+    "completion_tokens": 615,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 1138,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    },
+    "total_tokens": 1753
+  }
+}

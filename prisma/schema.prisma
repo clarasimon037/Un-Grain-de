@@ -1,0 +1,36 @@
+// Prisma schema for Restaurant "Un Grain de..."
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Reservation {
+  id          String   @id @default(cuid())
+  name        String
+  email       String
+  phone       String?
+  date        String   // Format: YYYY-MM-DD
+  time        String   // Format: HH:MM
+  guests      Int      // Number of people
+  occasion    String?  // Special occasion (birthday, anniversary, etc.)
+  allergies   String?  // Allergies or dietary restrictions
+  notes       String?  // Additional notes
+  status      String   @default("pending") // pending, confirmed, cancelled
+  confirmationCode String @unique @default(cuid())
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}
+
+model ContactMessage {
+  id        String   @id @default(cuid())
+  name      String
+  email     String
+  message   String
+  createdAt DateTime @default(now())
+  read      Boolean  @default(false)
+}

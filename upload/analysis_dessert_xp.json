@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "### Nom du dessert : Crème brûlée  \n\n### Ingrédients visibles :  \n- **Base crémeuse** : Une crème épaisse, lisse et onctueuse (typique de la crème brûlée, composée de crème fraîche, de lait, de jaunes d’œufs et de sucre vanillé).  \n- **Croustillant caramélisé** : Une couche de caramel brûlé en surface, de couleur dorée à brun foncé, avec des zones plus sombres (signes d’un caramélisation parfaite).  \n- **Poudre de sucre** : Des grains de sucre en poudre finement saupoudrés sur le caramel, ajoutant une touche de texture et de douceur visuelle.  \n\n\n### Style de présentation :  \n- **Contenant** : Servie dans un petit ramequin ovale en céramique blanche, aux bords légèrement évasés, qui met en valeur la couleur dorée du dessert.  \n- **Assiette** : Posée sur une assiette noire rectangulaire, dont la surface est parsemée de poudre de sucre (répandue de manière artistique, comme des étoiles ou des taches).  \n- **Accompagnement** : Une cuillère en métal (argentée) est placée à côté du ramequin, avec un manche orné de motifs torsadés, prête à être utilisée.  \n- **Esthétique** : L’association du blanc du ramequin, du noir de l’assiette et du doré du caramel crée un contraste visuel fort et élégant. La poudre de sucre sur l’assiette ajoute une touche de raffinement et de légèreté, tandis que le caramel brûlé donne une impression de gourmandise et de texture croquante.  \n\nLe tout évoque un dessert classique, sophistiqué et appétissant, typique des desserts fins.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1774233157,
+  "id": "202603231032061471ec651ca6496f",
+  "model": "glm-4.6v",
+  "object": "chat.completion",
+  "request_id": "202603231032061471ec651ca6496f",
+  "usage": {
+    "completion_tokens": 451,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 1436,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    },
+    "total_tokens": 1887
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "### Nom du dessert : Mini cheesecake au caramel et cacao  \n\n### Ingrédients visibles :  \n- **Base** : Une fine couche de croûte (probablement un mélange de biscuits émiettés et de beurre, de couleur dorée, visible à la base du dessert).  \n- **Garniture principale** : Une couche de crème onctueuse, blanche et lisse (typique de la texture d’un cheesecake, à base de fromage frais ou de crème).  \n- **Décoration en surface** : Un filet de caramel liquide (couleur ambrée) disposé en quadrillage (grille) sur le dessus de la crème.  \n- **Accents de cacao** : Des poudres de cacao (ou de chocolat amer) saupoudrées en traits irréguliers sur le côté gauche de l’assiette, ajoutant une touche de contraste visuel.  \n\n### Style de présentation :  \n- **Assiette** : Un plat carré, blanc et lisse, qui met en valeur les couleurs du dessert.  \n- **Disposition** : Le mini cheesecake est placé au centre de l’assiette, avec le filet de caramel qui s’étend légèrement au-delà de son contour, créant un effet « déborde » esthétique.  \n- **Accents graphiques** : Le quadrillage de caramel est régulier et précis, tandis que la poudre de cacao forme des traits plus spontanés, ajoutant de la dynamique à la composition.  \n- **Couverts** : Une cuillère en métal (argentée) est posée à côté du dessert, prête à être utilisée, ce qui renforce l’aspect « prêt à déguster ».  \n\nL’ensemble est sobre mais élégant, avec un équilibre entre les couleurs (blanc, or, marron) et les textures (lisse, croquant, liquide), typique d’une présentation de pâtisserie fine.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1774233184,
+  "id": "202603231032369e37d3e7c6774266",
+  "model": "glm-4.6v",
+  "object": "chat.completion",
+  "request_id": "202603231032369e37d3e7c6774266",
+  "usage": {
+    "completion_tokens": 450,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 648,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    },
+    "total_tokens": 1098
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "### Nom du dessert : Fondant au chocolat (ou \"molten chocolate cake\")  \n\n### Ingrédients visibles :  \n- **Fondant au chocolat** : Un gâteau dense, de couleur marron foncé, avec une surface légèrement craquelée et un centre qui semble fondant (caractéristique du \"molten cake\"). Il est saupoudré de sucre glace (poudre blanche) et posé sur du papier de cuisson violet.  \n- **Glace vanille** : Une boule de glace de couleur crème pâle, dans un petit bol transparent.  \n- **Sauce crémeuse jaune** : Une sauce liquide, de couleur jaune pâle (probablement crème anglaise, crème vanille ou sauce au caramel léger), dans un autre petit bol transparent.  \n- **Décoration** : Des éclats de chocolat (ou de cacao) saupoudrés autour du dessert sur la plaque blanche.  \n\n\n### Style de présentation :  \nLe dessert est disposé sur une **grande plaque blanche rectangulaire** (style \"plateau de service\"). Le fondant au chocolat est placé dans un **petit bol blanc**, posé sur du papier de cuisson violet (qui ajoute une touche de couleur). À côté, deux **petits bols transparents** contiennent respectivement la glace vanille et la sauce crémeuse. Un **cuillère en métal** (argentée) est posée à côté du bol de fondant. La décoration avec des éclats de chocolat (ou cacao) dispersés autour du plat donne un aspect **rustique et gourmand**, tout en restant soigné. L’ensemble est équilibré, avec des couleurs contrastées (marron du chocolat, blanc de la plaque et du sucre glace, jaune de la glace et de la sauce, violet du papier) qui rendent le dessert appétissant et visuellement attractif.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1774233165,
+  "id": "202603231032210a84bb46170e4216",
+  "model": "glm-4.6v",
+  "object": "chat.completion",
+  "request_id": "202603231032210a84bb46170e4216",
+  "usage": {
+    "completion_tokens": 443,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 1368,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    },
+    "total_tokens": 1811
+  }
+}

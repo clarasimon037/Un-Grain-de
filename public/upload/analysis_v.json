@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "Ce plat est une **salade composée accompagnée d’un rouleau de viande en sauce** (ou d’un roulé de poisson, selon le type de viande visible).  \n\n\n### **Ingrédients visibles** :  \n- **Partie principale (rouleau)** : Un cylindre de viande (probablement de la volaille, du porc ou du poisson) enrobé d’une sauce onctueuse, blanche et crémeuse (style béchamel ou sauce au fromage). La sauce s’étale légèrement autour du rouleau sur l’assiette.  \n- **Salade** : Un mélange de feuilles de salade variées :  \n  - Feuilles vertes claires (type laitue, endive ou salade iceberg),  \n  - Feuilles violettes/rouges (radicchio ou salade rouge),  \n  - Feuilles vertes foncées (épinards ou roquette).  \n  La salade est parsemée de **graines de sésame blanches** et arrosée d’une **vinaigrette dorée** (probablement à base d’huile et de vinaigre, ou de sauce soja).  \n\n\n### **Style de présentation** :  \n- **Assiette** : Rectangulaire, blanche, posée sur une table en bois.  \n- **Disposition** : Le rouleau de viande est placé à gauche, la salade à droite, créant un contraste visuel entre la partie « chaude » (rouleau) et « froide » (salade).  \n- **Détails** : Une pincée de **piment en poudre (rouge)** est saupoudrée en arrière-plan sur l’assiette, ajoutant une touche de couleur et de saveur.  \n- **Couverts** : Fourchette à gauche, couteau à droite (avec un manche noir), et un verre à pied (avec une boisson orange) en haut à droite.  \n\n\nL’ensemble est simple mais équilibré, avec une touche de gourmandise (sauce crémeuse) et de fraîcheur (salade croquante).",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1774232134,
+  "id": "202603231015040f8b70a813064ebd",
+  "model": "glm-4.6v",
+  "object": "chat.completion",
+  "request_id": "202603231015040f8b70a813064ebd",
+  "usage": {
+    "completion_tokens": 493,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 833,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    },
+    "total_tokens": 1326
+  }
+}

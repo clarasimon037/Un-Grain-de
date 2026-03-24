@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "### Nom du plat :  \nCe plat s’apparente à un **pavé de saumon à la crème** (ou *salmon steak with creamy sauce*), accompagné de riz et de salade.  \n\n\n### Ingrédients visibles :  \n- **Pavé de saumon** : Un filet de saumon cuit (aspect grillé ou poêlé, avec une peau sombre et une chair rosée).  \n- **Sauce crèmeuse** : Une sauce blanche épaisse (probablement à base de crème fraîche, fromage ou beurre) recouvrant une partie du saumon.  \n- **Riz blanc** : Un monticule de riz cuit à l’eau, lisse et brillant (peut-être légèrement nappé de la même sauce crèmeuse).  \n- **Salade verte** : Des feuilles de salade (type laitue ou roquette) fraîches, disposées à côté du saumon.  \n- **Petit contenant** : Un mini pot en plastique transparent contenant une sauce supplémentaire (probablement une sauce pour le riz ou la salade, comme une vinaigrette ou une crème légère).  \n\n\n### Style de présentation :  \n- **Assiette blanche** : Le plat est servi sur une assiette plate et sobre, qui met en valeur les couleurs des aliments.  \n- **Disposition équilibrée** : Le saumon (avec sa sauce) occupe une partie de l’assiette, le riz forme un monticule à côté, et la salade verte est disposée en base ou à côté du saumon pour ajouter une touche de fraîcheur visuelle.  \n- **Sauce artistique** : La sauce crèmeuse est étalée de manière généreuse mais soignée sur le saumon, créant un contraste entre la texture lisse de la sauce et la peau grillée du poisson.  \n- **Détails subtils** : Une pincée de piment ou d’épice rouge est visible sur le bord de l’assiette, ajoutant une touche de couleur et de saveur esthétique.  \n\n\nCe plat combine des éléments classiques (poisson, riz, salade) avec une sauce onctueuse, dans une présentation simple mais appétissante, typique des plats de poisson servis en restauration.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1774231813,
+  "id": "202603231009399515bf3a80e845b4",
+  "model": "glm-4.6v",
+  "object": "chat.completion",
+  "request_id": "202603231009399515bf3a80e845b4",
+  "usage": {
+    "completion_tokens": 544,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 1365,
+    "prompt_tokens_details": {
+      "cached_tokens": 28
+    },
+    "total_tokens": 1909
+  }
+}

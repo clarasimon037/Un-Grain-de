@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "Voici une description détaillée de l'intérieur de ce restaurant, basée sur l'image fournie :\n\n**Ambiance générale :** L'ambiance est chaleureuse et conviviale, avec un mélange de rusticité et de modernité. Le restaurant semble accueillant et confortable, idéalement adapté pour des repas entre amis ou en famille.\n\n**Décoration :**\n*   **Murs :** Les murs sont peints en un ton de violet/gris, ce qui crée une atmosphère douce et relaxante.\n*   **Éléments décoratifs :** On remarque une décoration originale avec une lanterne blanche contenant une figurine (peut-être un marin ou un personnage de conte) sur un meuble sombre. Un panier suspendu au mur, contenant des objets, ajoute une touche rustique et personnelle. Une plante verte près de la fenêtre apporte une touche de nature.\n*   **Affichages :** Des tableaux noirs (chalkboards) sont présents, probablement pour afficher les menus ou des promotions, ce qui renforce l'aspect authentique et local.\n\n**Mobilier :**\n*   **Tables :** Les tables sont en bois foncé, de forme rectangulaire, et sont dressées avec des nappes bleues, des couverts, des verres et des menus.\n*   **Chaises :** Des chaises en bois, avec un design simple et robuste, sont disposées autour des tables.\n*   **Banc :** Un banc de couleur turquoise (ou bleu clair) long, recouvert de tissu, est installé le long d'un mur, offrant une alternative confortable aux chaises.\n\n**Style :**\nLe style peut être qualifié de **contemporain rustique** ou **bistronomique**. Il allie des éléments classiques (bois, mobilier simple) à des touches de couleur et de design plus modernes (le banc turquoise, la lanterne décorative, les murs colorés). L'ensemble est fonctionnel et esthétique.\n\n**Éclairage :**\nL'éclairage est doux et chaleureux. Des guirlandes lumineuses sont installées autour des grandes fenêtres, créant une ambiance festive et agréable. L'éclairage général semble être de type indirect, ce qui contribue à la sensation de confort et de détente.\n\n**Capacité estimée :**\nEn observant l'espace et la disposition des tables, on peut estimer que le restaurant peut accueillir environ **20 à 30 couverts**. Il s'agit d'un établissement de taille moyenne, pas trop grand, ce qui favorise une certaine intimité.\n\n**Atmosphère générale :**\nL'atmosphère générale est **accueillante, détendue et chaleureuse**. Le mélange des couleurs (violet/gris, turquoise, bois foncé), l'éclairage doux et les éléments décoratifs originaux créent un environnement agréable où l'on se sent à l'aise pour passer un bon moment. L'ouverture sur l'extérieur (grande fenêtre) permet de voir l'activité dehors, ce qui peut être agréable, surtout en soirée.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1774233364,
+  "id": "20260323103527fab737bf9d1d4a39",
+  "model": "glm-4.6v",
+  "object": "chat.completion",
+  "request_id": "20260323103527fab737bf9d1d4a39",
+  "usage": {
+    "completion_tokens": 704,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 846,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    },
+    "total_tokens": 1550
+  }
+}

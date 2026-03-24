@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "### Nom du plat  \nCe plat pourrait s’appeler **« Roulé de poisson au beurre blanc, pommes de terre rôties et courgettes sautées »** (ou une variante comme « Roulé de volaille au beurre blanc » si le roulé est à base de volaille). Le nom met en avant les éléments clés : le roulé (poisson ou volaille), la sauce crémeuse, les accompagnements et leur préparation.  \n\n\n### Ingrédients visibles  \n1. **Roulé principal** :  \n   - Un roulé de viande blanche (poisson ou volaille) en forme de saucisse, lisse et compact, recouvert d’une sauce onctueuse.  \n\n2. **Sauce crémeuse** :  \n   - Une sauce blanche épaisse, probablement un **beurre blanc** (à base de beurre, vin blanc, échalotes, et éventuellement crème fraîche), parsemée de petits grains (poivre ou épices fines).  \n\n3. **Accompagnement 1 : Pommes de terre** :  \n   - Des tranches de pommes de terre rôties (ou sautées), dorées et croustillantes, avec des bords légèrement croquants et une chair tendre.  \n\n4. **Accompagnement 2 : Courgettes** :  \n   - Des courgettes râpées ou en lamelles fines, sautées (ou rôties) avec des oignons, présentées en tas compact. Les courgettes sont vertes et brillantes, suggérant une cuisson douce pour conserver leur texture.  \n\n5. **Décoration** :  \n   - Une pincée de piment rouge (ou paprika) en poudre, disposée en trait fin sur le côté droit de la sauce, ajoutant une touche de couleur et de piquant.  \n\n\n### Style de présentation  \n- **Assiette** : Une assiette carrée blanche, qui met en valeur les couleurs des ingrédients (jaune des pommes de terre, vert des courgettes, blanc de la sauce et du roulé).  \n- **Disposition** :  \n  - Le roulé est placé au centre, posé sur un « lac » de sauce crémeuse qui s’étale légèrement.  \n  - Les pommes de terre rôties sont groupées à gauche du roulé.  \n  - Les courgettes sautées forment un petit tas à droite du roulé.  \n  - La poudre de piment rouge décore la sauce, créant un contraste visuel.  \n- **Esthétique** : Le plat est équilibré, avec des textures (croustillant des pommes de terre, douceur des courgettes, onctuosité de la sauce) et des couleurs (jaune, vert, blanc, rouge) qui rendent le plat appétissant et soigné. La présentation est simple mais élégante, typique d’une cuisine « bistronomique » ou familiale raffinée.  \n\n\nCe plat combine des saveurs classiques (crémeux, rôti, sauté) avec une présentation soignée, idéale pour un repas complet et savoureux.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1774231845,
+  "id": "202603231010091cb6e9c6a499445a",
+  "model": "glm-4.6v",
+  "object": "chat.completion",
+  "request_id": "202603231010091cb6e9c6a499445a",
+  "usage": {
+    "completion_tokens": 730,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 1213,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    },
+    "total_tokens": 1943
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "Ce dessert est une **crème brûlée** (ou crème catalane, selon les variations).  \n\n### Ingrédients visibles :  \n- Une couche supérieure **caramélisée** (brûlée) de couleur ambrée à brun foncé, avec des craquelures typiques de la cuisson au chalumeau.  \n- Des **feuilles de persil frais** (ou d’une herbe verte similaire) parsemées sur le dessus, servant de garniture.  \n- Des traces de **poudre rouge** (probablement de paprika ou de piment doux) sur l’assiette, ajoutant une touche de couleur et de saveur.  \n\n### Style de présentation :  \n- Servie dans un **petit ramequin en terre cuite noire** (ou en céramique), qui met en valeur la texture dorée de la crème.  \n- Posée sur une **assiette blanche** (rectangulaire, avec des angles arrondis) pour un contraste visuel net.  \n- Accompagnée d’une **cuillère en métal** (argentée) à côté du ramequin, prête à être utilisée.  \n- L’ensemble est sobre mais élégant, avec des accents de couleur (poudre rouge, herbe verte) qui rehaussent l’apparence du dessert.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1774232784,
+  "id": "2026032310261259c0d02fc82644a2",
+  "model": "glm-4.6v",
+  "object": "chat.completion",
+  "request_id": "2026032310261259c0d02fc82644a2",
+  "usage": {
+    "completion_tokens": 310,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 872,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    },
+    "total_tokens": 1182
+  }
+}

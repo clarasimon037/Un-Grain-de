@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "Ce plat est une **tarte aux champignons** (ou quiche aux champignons) servie sur une assiette rectangulaire blanche, accompagnée d’une petite salade. Voici une description détaillée :\n\n\n### **1. La tarte aux champignons**  \n- **Pâte** : La base est une pâte feuilletée dorée, croustillante et bien cuite, avec des bords légèrement relevés.  \n- **Filling** : La tarte est garnie d’une préparation onctueuse à base de champignons (noirs, probablement shiitake ou morilles) et d’un mélange crémeux (œufs battus, crème fraîche ou lait, épices comme le thym ou le persil). Les champignons sont bien cuits, avec des arômes fumés et terreux.  \n- **Topping** : La surface est recouverte d’une couche de fromage fondu (probablement emmental ou gruyère) qui a légèrement grillé, formant des filaments dorés et des points de caramélisation. Des morceaux de champignons noirs sont visibles à travers le fromage, ajoutant de la texture et de la saveur.  \n- **Aspect visuel** : La tarte a une couleur dorée et brune, avec des traces de cuisson (grillées) sur la surface, indiquant une cuisson au four jusqu’à ce que le fromage soit bien fondu et la pâte croustillante.  \n\n\n### **2. La salade**  \n- **Ingrédients** : Une petite portion de salade composée de feuilles de laitue (romaine ou batavia) et de chou frisé (fraises de bois), avec des feuilles de radicchio (rouge) pour un contraste de couleur.  \n- **Dressage** : La salade est disposée à côté de la tarte, fraîche et croquante, offrant un contrepoint léger et rafraîchissant au plat principal.  \n\n\n### **3. Décoration de l’assiette**  \n- Des paillettes de fromage (gruyère râpé) sont parsemées autour de la tarte.  \n- Une pincée de paprika (ou de piment doux) est saupoudrée sur l’assiette, ajoutant une touche de couleur orangée et une légère saveur épicée.  \n\n\n### **4. Contexte**  \nLe plat est servi sur une table en bois sombre, avec un verre d’eau et des couverts (fourchette, couteau) en arrière-plan, suggérant un repas dans un restaurant ou un café. L’assiette blanche met en valeur la couleur dorée de la tarte et la fraîcheur de la salade, créant un visuel appétissant et équilibré.  \n\n\nCe plat combine la richesse des champignons et du fromage avec la légèreté de la salade, offrant une expérience gustative à la fois savoureuse et équilibrée.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1774231348,
+  "id": "20260323100148bdc3e3696a4840e7",
+  "model": "glm-4.6v",
+  "object": "chat.completion",
+  "request_id": "20260323100148bdc3e3696a4840e7",
+  "usage": {
+    "completion_tokens": 696,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 982,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    },
+    "total_tokens": 1678
+  }
+}

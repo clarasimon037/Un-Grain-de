@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "### Nom du dessert  \n**Muffin au chocolat chaud (ou fondant au chocolat) en pot avec glace vanille**  \n\n\n### Ingrédients visibles  \n1. **Muffin/fondant au chocolat** :  \n   - Coquille en papier jaune (aspect légèrement bruni, typique d’un muffin cuit).  \n   - Pâte dense, foncée (chocolat) avec une surface légèrement craquelée et une poudre blanche (probablement du sucre glace ou du cacao en poudre) saupoudrée.  \n\n2. **Glace vanille** :  \n   - Boule de glace de couleur crème pâle, servie dans un petit ramequin transparent.  \n\n3. **Décoration** :  \n   - Poudre de cacao (ou de chocolat) parsemée autour du pot et du ramequin sur l’assiette.  \n\n\n### Style de présentation  \n- **Support** : Un pot noir (style « pot à crème ») contenant le muffin, posé sur une assiette blanche rectangulaire.  \n- **Accompagnement** : Un petit ramequin transparent avec la glace vanille, placé à côté du pot.  \n- **Détails esthétiques** :  \n  - Poudre de cacao disséminée de manière artistique sur l’assiette (créant un contraste visuel avec le blanc de l’assiette).  \n  - Une cuillère en métal (argentée) posée sur l’assiette, prête à être utilisée.  \n- **Ambiance** : Présentation simple mais élégante, avec un contraste de couleurs (noir du pot, jaune du papier, blanc de l’assiette et de la glace, marron du cacao) qui met en valeur le dessert.  \n\n\nCe dessert allie la richesse du chocolat (muffin) à la fraîcheur de la glace vanille, avec une présentation soignée qui souligne ses textures et ses saveurs.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1774232703,
+  "id": "202603231024382fd05053a2e14364",
+  "model": "glm-4.6v",
+  "object": "chat.completion",
+  "request_id": "202603231024382fd05053a2e14364",
+  "usage": {
+    "completion_tokens": 470,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 720,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    },
+    "total_tokens": 1190
+  }
+}

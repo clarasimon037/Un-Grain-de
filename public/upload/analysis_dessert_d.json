@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "Ce n’est pas un dessert, mais un plat principal : un **burger gourmand**.  \n\n### Détails :  \n- **Nom du plat** : Burger (avec accompagnement de pommes de terre)  \n- **Ingrédients visibles** :  \n  - Un bun (pain de burger) doré et croustillant.  \n  - De la viande (probablement un steak haché) à l’intérieur du bun.  \n  - Des légumes (laitue visible) et une sauce crémeuse (type sauce tartare ou mayonnaise) qui s’écoule légèrement.  \n  - Des **pommes de terre rôties** (ou frites épaisses) dorées, croustillantes, assaisonnées (épices ou sel).  \n  - Une petite portion de sauce blanche (peut-être une sauce au yaourt ou une purée) à côté du burger.  \n- **Style de présentation** :  \n  Le plat est servi sur une **assiette blanche rectangulaire**, avec le burger comme élément central, les pommes de terre disposées à côté (en tas informel), et la sauce blanche en petit monticule. La décoration est minimaliste, avec une touche d’épices (poudre rouge) sur l’assiette pour un aspect gourmand. Le tout est posé sur une table (avec un tapis de table visible sous l’assiette), dans un cadre de restaurant.  \n\nCe plat combine un burger classique avec des accompagnements solides (pommes de terre), typique d’une cuisine américaine ou « comfort food ».",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1774232667,
+  "id": "202603231024080ded7b411a654a76",
+  "model": "glm-4.6v",
+  "object": "chat.completion",
+  "request_id": "202603231024080ded7b411a654a76",
+  "usage": {
+    "completion_tokens": 362,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 212,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    },
+    "total_tokens": 574
+  }
+}

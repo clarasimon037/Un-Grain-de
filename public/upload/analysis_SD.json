@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "### Nom du plat :  \n**Roulés de tortilla au thon et aux herbes** (ou *tortilla wraps au thon*)  \n\n\n### Ingrédients visibles :  \n- **Enveloppe** : Des tortillas (ou wraps) blanches, fines et souples, roulées et coupées en tronçons.  \n- **Farcissage** : Un mélange crémeux à base de **thon** (visible par sa couleur beige rosée et sa texture hachée), mélangé à des **herbes fraîches** (probablement persil, ciboulette ou basilic, identifiables par leurs feuilles vertes ciselées).  \n- **Accompagnement** : Une salade de feuilles de **laitue** (feuilles vertes tendres, type mache ou roquette) et de **feuilles de salade rouge** (ajoutant une touche de couleur et de texture).  \n- **Garniture** : Une pincée de **piment de Cayenne** (ou paprika fumé) saupoudrée sur le plat, et une touche de **sauce crémeuse** (peut-être mayonnaise ou yaourt) déposée en pointe sur le coin supérieur droit de l’assiette.  \n\n\n### Style de présentation :  \n- **Assiette** : Une assiette blanche, carrée et légèrement incurvée, avec des rainures discrètes sur les bords, donnant un aspect moderne et épuré.  \n- **Disposition** : Les roulés de tortilla sont disposés de manière **décontractée mais soignée** au centre de l’assiette, entourés de la salade de feuilles. Les tronçons de tortilla sont coupés à angle, révélant la farce crémeuse à l’intérieur.  \n- **Détails** : La salade est parsemée de quelques feuilles de salade plus grandes, et la poudre de piment est répartie délicatement sur l’assiette, ajoutant une touche de couleur et de saveur. La sauce crémeuse est déposée en « filet » pour un aspect raffiné.  \n- **Ambiance** : L’ensemble est frais, léger et appétissant, avec un contraste entre les couleurs (blanc de la tortilla, vert de la salade, beige du thon, rouge du piment), typique d’un plat estival ou d’un apéritif.  \n\n\nCe plat allie simplicité et gourmandise, avec une présentation qui met en valeur les ingrédients frais et la texture crémeuse de la farce.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1774231829,
+  "id": "2026032310095418743ca107c24c87",
+  "model": "glm-4.6v",
+  "object": "chat.completion",
+  "request_id": "2026032310095418743ca107c24c87",
+  "usage": {
+    "completion_tokens": 597,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 847,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    },
+    "total_tokens": 1444
+  }
+}

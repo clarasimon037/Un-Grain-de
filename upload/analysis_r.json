@@ -1,0 +1,28 @@
+{
+  "choices": [
+    {
+      "finish_reason": "stop",
+      "index": 0,
+      "message": {
+        "content": "**Nom du plat** : Pavé de thon grillé (ou steak de thon grillé) accompagné de frites de patate douce, salade et sauce.  \n\n\n### **Ingrédients visibles** :  \n- **Pavé de thon** : Deux tranches de thon grillé, avec des marques de grillade en forme de losanges (grillage croisé) sur la surface, présentant une coloration rosée à brunie (signe d’une cuisson à cœur).  \n- **Frites de patate douce** : Des bâtonnets de patate douce dorés, légèrement croustillants, avec des zones de grillage et une texture épaisse.  \n- **Salade** : Un mélange de feuilles de laitue (type frisée ou romaine), avec une touche de graines blanches (probablement du sésame) et une vinaigrette ou huile.  \n- **Sauce** : Une sauce épaisse, brune et lisse (type sauce barbecue ou teriyaki) servie dans un petit ramequin transparent.  \n- **Décoration** : Des traces de poudre d’épices (rougeâtre, peut-être du paprika ou du piment) saupoudrées sur le plat.  \n\n\n### **Style de présentation** :  \n- **Assiette** : Servi sur une grande assiette blanche rectangulaire, avec un découpage en sections (ou un agencement clair des éléments).  \n- **Disposition** : Le thon est placé au centre, les frites de patate douce à gauche, la salade à droite, et la sauce dans un ramequin à côté de la salade.  \n- **Esthétique** : Simple et appétissant, avec un contraste de couleurs (rosé du thon, doré des frites, vert de la salade, brun de la sauce) et une présentation « family-style » (rustique, convivial). Les marques de grillade sur le thon et les frites ajoutent une touche de gourmandise, tandis que la salade apporte une touche fraîche.  \n\n\nCe plat combine des saveurs grillées, douces (patate douce) et fraîches (salade), avec une sauce qui complète le thon.",
+        "role": "assistant"
+      }
+    }
+  ],
+  "created": 1774231873,
+  "id": "202603231010394983f826d8ec4e86",
+  "model": "glm-4.6v",
+  "object": "chat.completion",
+  "request_id": "202603231010394983f826d8ec4e86",
+  "usage": {
+    "completion_tokens": 509,
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    },
+    "prompt_tokens": 1023,
+    "prompt_tokens_details": {
+      "cached_tokens": 4
+    },
+    "total_tokens": 1532
+  }
+}
